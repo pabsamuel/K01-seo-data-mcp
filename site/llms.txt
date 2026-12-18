@@ -1,0 +1,30 @@
+# SEO Data MCP
+
+> Developer preview of a local stdio MCP server for Google Search Console, Bing Webmaster Tools, IndexNow, PageSpeed Insights and CrUX. Runs on your computer using your own provider credentials; SEO data does not pass through Atesen Software.
+
+Made by Atesen Software (https://atesensoftware.com/). Independent software; not affiliated with Google or Microsoft.
+
+## Status
+- Developer preview. The npm package is not yet published.
+- Billing and checkout are not open yet; nothing can be bought today.
+- Setup instructions and GitHub release package: https://seo-data.atesensoftware.com/docs/
+
+## What it does (8 tools, Node.js 22+)
+- Search performance: Google Search Console queries, sitemaps and indexed URL inspection.
+- Bing visibility: Bing Webmaster Tools query statistics and crawl issues.
+- URL submission: IndexNow submission with a site-hosted verification key and explicit confirmation.
+- Page experience: PageSpeed Insights lab metrics and CrUX field metrics when available.
+
+## Planned pricing (checkout not open yet)
+- Free ($0): 3 tools, 20 calls per UTC day (search queries, sitemap lists and PageSpeed).
+- Starter ($12/month, planned): all 8 tools, 1,000 calls per UTC day, your own provider credentials.
+- Pro ($29/month, planned): all 8 tools, 5,000 calls per UTC day.
+
+## Pages
+- Home: https://seo-data.atesensoftware.com/
+- Setup guide: https://seo-data.atesensoftware.com/docs/
+- Support: https://seo-data.atesensoftware.com/support/
+- Privacy: https://seo-data.atesensoftware.com/privacy/
+- Terms (EULA): https://seo-data.atesensoftware.com/eula/
+- Refunds: https://seo-data.atesensoftware.com/refunds/
+- Source: https://github.com/pabsamuel/K01-seo-data-mcp

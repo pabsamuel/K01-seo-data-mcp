@@ -30,4 +30,11 @@ test('search discovery agrees across the preview, setup, and support pages', asy
   const previewCommand = 'npx -y --package C:/path/pabsamuel-seo-data-mcp-0.1.0.tgz seo-data-mcp --help';
   assert.ok(pages[0].includes(`<pre>${previewCommand}</pre>`));
   assert.ok(pages[1].includes(`<code>${previewCommand}</code>`));
+
+  const llms = await readFile('site/llms.txt', 'utf8');
+  assert.match(llms, /^# SEO Data MCP/);
+  assert.match(llms, /Developer preview/);
+  assert.match(llms, /checkout (is )?not open yet/i);
+  for (const route of routes) assert.ok(llms.includes(origin + route), route);
+  assert.ok(!/FOUNDING40/i.test(llms));
 });
