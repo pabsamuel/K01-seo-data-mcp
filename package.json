@@ -28,7 +28,7 @@
     "prepack": "npm run build",
     "check": "tsc --noEmit",
     "live": "npm run build && node scripts/live.mjs",
-    "predeploy": "powershell -NoProfile -ExecutionPolicy Bypass -File C:\\Users\\sametatesen2\\Desktop\\AI-EKIP\\araclar\\deploy-on-kontrol.ps1",
+    "predeploy": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"& (Join-Path $HOME 'Desktop/AI-EKIP/araclar/deploy-on-kontrol.ps1')\"",
     "deploy": "wrangler deploy"
   },
   "dependencies": {

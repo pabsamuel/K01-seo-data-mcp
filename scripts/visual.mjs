@@ -1,6 +1,6 @@
 import {chromium} from '../../014-help-scout-conversation-archive-pdf-csv/node_modules/playwright-core/index.mjs';
 import {mkdir,writeFile} from 'node:fs/promises';
-const browser=await chromium.launch({executablePath:'C:/Users/sametatesen2/AppData/Local/ms-playwright/chromium-1228/chrome-win64/chrome.exe',headless:true});
+const browser=await chromium.launch({executablePath:process.env.LOCALAPPDATA+'/ms-playwright/chromium-1228/chrome-win64/chrome.exe',headless:true});
 const results=[];
 try {
   for(const width of [1440,375]) {

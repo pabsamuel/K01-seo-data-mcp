@@ -3,7 +3,7 @@
 Authorization already covers publish/push/submission. Spend $0; do not buy directory placement, hosting, API quota or proxy services. Do not bypass login, CAPTCHA or payment walls. No Chrome/browser extension is needed. Use the normal web UI available to your agent.
 
 ## Current deliverables and truthful status
-- Repo: `C:\Users\sametatesen2\Desktop\Projeler\K01-seo-data-mcp`
+- Repo: `%USERPROFILE%\Desktop\Projeler\K01-seo-data-mcp`
 - GitHub: https://github.com/pabsamuel/K01-seo-data-mcp
 - Release: https://github.com/pabsamuel/K01-seo-data-mcp/releases/tag/v0.1.0
 - Site: https://seo-data.atesensoftware.com/ (preview, billing closed).
@@ -51,7 +51,7 @@ Official: https://glama.ai/mcp/faq
 - mcp.so: https://mcp.so/submit?type=server displays `$39 one-time publishing fee`. This is blocked by the user's $0 rule. Do not pay or search for a bypass.
 
 ## 7. Paddle catalog + webhook + real sandbox checkout
-The MCP executable never contacts billing. Only this separate website/worker uses Paddle. Existing router: `C:\Users\sametatesen2\Desktop\Projeler\paddle-hooks`, endpoint `https://paddle-hooks.atesensoftware.com/paddle`. Do not replace its shared ROUTES value or edit another session's tree.
+The MCP executable never contacts billing. Only this separate website/worker uses Paddle. Existing router: `%USERPROFILE%\Desktop\Projeler\paddle-hooks`, endpoint `https://paddle-hooks.atesensoftware.com/paddle`. Do not replace its shared ROUTES value or edit another session's tree.
 
 1. Open the existing Paddle **sandbox** dashboard. Create SEO Data MCP product and two recurring monthly prices: Starter USD **12**, Pro USD **29**. In Turkish locale type whole numbers `12` and `29`, not `12.00`. Inspect stored cents: 1200/2900. No real charge/card is permitted.
 2. Provision a **separate sandbox** Worker, D1 database, domain and Ed25519 signing key. Keep its public key out of the production package; sandbox keys must never unlock the production binary. Use `billing/worker.mjs` and `billing/migrations/0001.sql`. Configure `PADDLE_ENV=sandbox` and sandbox price IDs; do not set it to live. Existing preview does not contain DB or webhook credentials and answers `BILLING_NOT_CONFIGURED`.
@@ -63,4 +63,4 @@ The MCP executable never contacts billing. Only this separate website/worker use
 8. In checkout the site creates a 256-bit random installation capability; paid webhook custom_data carries it. POST /api/license retrieves only that capability's key on the same origin. Save the key privately to SEO_MCP_LICENSE_FILE, then verify all eight tools appear/unlock. Retrieve renewal keys manually; offline licenses expire at period end. Refunds cannot revoke them immediately. Do not claim otherwise.
 9. The billing data includes an opaque subscription ID/token and event IDs; do not collect contacts or report data. For deletion requests, verify via the installation capability and delete the matching DB license. Remove old event records only after the reconciliation policy is satisfied; no scheduled retention job is included yet.
 
-Samet'e ait adım: Erişilemeyen telefon/OTP veya kimlik doğrulaması istenirse yalnız o adımı Samet tamamlar; kimlik/telefon bilgisi toplanmaz.
+Hesap sahibinin doğrulaması: Erişilemeyen telefon/OTP veya kimlik doğrulaması istenirse yalnız o adımı hesap sahibi tamamlar; kimlik/telefon bilgisi toplanmaz.
